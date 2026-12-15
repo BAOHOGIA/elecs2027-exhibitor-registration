@@ -1,95 +1,96 @@
-:root{--ink:#17212b;--muted:#687580;--line:#dce2e7;--accent:#078b88;--accent-dark:#066d70;--soft:#f1f8f7}*{box-sizing:border-box}body{margin:0;background:#f2f4f6;color:var(--ink);font-family:'DM Sans',Arial,sans-serif;font-size:15px}.topbar{height:76px;background:#171e26;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,24px);box-shadow:0 2px 12px #0002}.brand{display:flex;flex-direction:column;text-decoration:none;color:#fff;line-height:1}.brand-mark{font-size:27px;font-weight:800;letter-spacing:2px}.brand-sub{font-size:9px;letter-spacing:3.2px;margin-top:5px}.topbar-label{font-size:12px;letter-spacing:1.5px;color:#d8dee4}.page-wrap{width:min(1040px,calc(100% - 36px));margin:42px auto 54px;background:#fff;padding:50px 68px 58px;border:1px solid #e8ecef;box-shadow:0 12px 38px #16202b0b}.intro{text-align:center;max-width:760px;margin:0 auto 44px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:2.5px;color:var(--accent);margin-bottom:12px}.i
-
-/* ELECS Vietnam 2027 brand and brochure-aligned components */
-body{background:#f3f8f7}.topbar,footer{background:#075f69}
-.brand img{display:block;width:142px;height:58px;object-fit:contain;background:#fff;border-radius:5px;padding:3px}
-.topbar-label{color:#e1f2ef}.eyebrow{color:#078b88}
-.title-rule{background:linear-gradient(90deg,#087d7d,#69bd49,#f0d51c)}
-.event-meta{display:flex;justify-content:center;gap:14px;margin:24px auto 14px;flex-wrap:wrap}
-.event-meta span{min-width:180px;padding:12px 18px;border:1px solid #d8e8e4;border-radius:5px;background:#f8fcfb}
-.event-meta strong,.event-meta small{display:block}.event-meta strong{color:#075f69;font-size:14px}
-.event-meta small{color:#687580;font-size:11px;margin-top:4px}
-.brochure-link{display:inline-block;margin-top:7px;color:#087d7d;font-size:13px;font-weight:800;text-decoration:none;border-bottom:1px solid #8ac9bb;padding-bottom:3px}
-.brochure-link:hover{color:#055b60}.booth-note,.booth-deadline{font-size:12px;line-height:1.6;color:#687580}
-.booth-note{margin:-7px 0 16px}.booth-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.booth-card{display:flex;flex-direction:column;gap:9px;padding:17px;border:1px solid #d6e4e1;border-radius:5px;background:#fbfdfc;cursor:pointer}
-.booth-card:has(input:checked){border:2px solid #078b88;background:#eff9f6;box-shadow:0 4px 16px #087d7d16;padding:16px}
-.booth-card input{accent-color:#078b88;width:16px;height:16px}.booth-name{font-size:11px;font-weight:800;letter-spacing:1.2px;color:#087d7d}
-.booth-card strong{font-size:22px;color:#075f69}.booth-card small{font-size:11px;line-height:1.5;color:#596671}
-.booth-deadline{margin:14px 0 0}.submit-wrap button{background:#078b88;box-shadow:0 5px 12px #078b882b}
-.submit-wrap button:hover{background:#066d70}
-@media(max-width:700px){.brand img{width:112px;height:48px}.booth-cards{grid-template-columns:1fr}.event-meta{gap:8px}.event-meta span{min-width:145px;flex:1}}
-
-
-/* ===== ELECS Vietnam 2027: KV-inspired visual refinement ===== */
-
-/* Turquoise-to-teal page background with subtle contour-line texture */
+/* ELECS Vietnam 2027 — complete stylesheet
+   Rebuilt to match the current index.html structure. */
+:root {
+  --ink: #17212b;
+  --muted: #687580;
+  --line: #dce7e5;
+  --accent: #078b88;
+  --accent-dark: #066d70;
+  --soft: #f1f8f7;
+  --teal: #075f69;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  background: linear-gradient(135deg, #f7fcfb 0%, #e2f5f2 42%, #b9e8e2 76%, #dff5f1 100%);
   position: relative;
   isolation: isolate;
-  background:
-    linear-gradient(135deg, #f7fcfb 0%, #e2f5f2 38%, #b9e8e2 72%, #dff5f1 100%);
 }
-
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  opacity: .48;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' fill='none'%3E%3Cg stroke='%23078b88' stroke-width='1.1' opacity='.34'%3E%3Cpath d='M-80 720 C180 520 330 880 590 690 S970 390 1190 590 S1450 850 1690 610'/%3E%3Cpath d='M-80 740 C180 540 330 900 590 710 S970 410 1190 610 S1450 870 1690 630'/%3E%3Cpath d='M-80 760 C180 560 330 920 590 730 S970 430 1190 630 S1450 890 1690 650'/%3E%3Cpath d='M-80 780 C180 580 330 940 590 750 S970 450 1190 650 S1450 910 1690 670'/%3E%3Cpath d='M-80 800 C180 600 330 960 590 770 S970 470 1190 670 S1450 930 1690 690'/%3E%3Cpath d='M-80 820 C180 620 330 980 590 790 S970 490 1190 690 S1450 950 1690 710'/%3E%3Cpath d='M-80 840 C180 640 330 1000 590 810 S970 510 1190 710 S1450 970 1690 730'/%3E%3Cpath d='M-80 860 C180 660 330 1020 590 830 S970 530 1190 730 S1450 990 1690 750'/%3E%3Cpath d='M-80 880 C180 680 330 1040 590 850 S970 550 1190 750 S1450 1010 1690 770'/%3E%3C/g%3E%3C/svg%3E");
+  opacity: .42;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' fill='none'%3E%3Cg stroke='%23078b88' stroke-width='1.1' opacity='.34'%3E%3Cpath d='M-80 720 C180 520 330 880 590 690 S970 390 1190 590 S1450 850 1690 610'/%3E%3Cpath d='M-80 740 C180 540 330 900 590 710 S970 410 1190 610 S1450 870 1690 630'/%3E%3Cpath d='M-80 760 C180 560 330 920 590 730 S970 430 1190 630 S1450 890 1690 650'/%3E%3Cpath d='M-80 780 C180 580 330 940 590 750 S970 450 1190 650 S1450 910 1690 670'/%3E%3Cpath d='M-80 800 C180 600 330 960 590 770 S970 470 1190 670 S1450 930 1690 690'/%3E%3Cpath d='M-80 820 C180 620 330 980 590 790 S970 490 1190 690 S1450 950 1690 710'/%3E%3Cpath d='M-80 840 C180 640 330 1000 590 810 S970 510 1190 710 S1450 970 1690 730'/%3E%3Cpath d='M-80 860 C180 660 330 1020 590 830 S970 530 1190 730 S1450 990 1690 750'/%3E%3C/g%3E%3C/svg%3E");
   background-size: cover;
   background-position: center bottom;
 }
-
-/* White header and larger, clearer event logo */
 .topbar {
-  height: 104px;
-  background: #ffffff;
-  color: #075f69;
-  padding: 0 max(5vw, 24px);
-  box-shadow: 0 3px 18px rgba(7, 95, 105, .09);
-}
-
-.brand {
+  min-height: 104px;
+  display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 8px max(5vw, 24px);
+  background: #fff;
+  color: var(--teal);
+  box-shadow: 0 3px 18px rgba(7,95,105,.09);
 }
-
+.brand { display: flex; align-items: center; justify-content: center; text-decoration: none; line-height: 1; }
 .brand img {
   display: block;
   width: 210px;
   height: 88px;
   object-fit: contain;
-  background: #ffffff;
-  border-radius: 0;
-  padding: 0;
+  background: #fff;
 }
-
-.topbar-label {
-  color: #075f69;
-  font-weight: 700;
+.topbar-label { color: var(--teal); font-size: 12px; font-weight: 700; letter-spacing: 1.5px; }
+.page-wrap {
+  width: min(1120px, calc(100% - 40px));
+  margin: 34px auto 48px;
+  padding: 0 68px 58px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(7,95,105,.10);
+  border-radius: 12px;
+  box-shadow: 0 12px 38px rgba(22,32,43,.08);
 }
-
-@media (max-width: 700px) {
-  .topbar {
-    height: 78px;
-    padding: 0 18px;
-  }
-
-  .brand img {
-    width: 150px;
-    height: 66px;
-  }
-
-  .topbar-label {
-    font-size: 9px;
-    letter-spacing: .7px;
-  }
+.intro {
+  max-width: 850px;
+  margin: 0 auto 0;
+  padding: 52px 24px 48px;
+  text-align: center;
+  background: linear-gradient(180deg, #fff 0%, #f2fbf9 100%);
 }
+.eyebrow { margin-bottom: 10px; color: var(--accent); font-size: 11px; font-weight: 800; letter-spacing: 2.5px; }
+.intro h1 { margin: 0; color: #14232c; font-size: clamp(30px, 4vw, 42px); line-height: 1.2; font-weight: 800; }
+.title-rule { width: 104px; height: 4px; margin: 18px auto 20px; border-radius: 99px; background: linear-gradient(90deg,#087d7d,#69bd49,#f0d51c); }
+.intro > p { max-width: 760px; margin: 0 auto; color: #687580; font-size: 16px; line-height: 1.7; }
+.event-meta { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin: 26px auto 16px; }
+.event-meta span { min-width: 190px; padding: 12px 18px; border: 1px solid #d8e8e4; border-radius: 7px; background: #fff; }
+.event-meta strong, .event-meta small { display: block; }
+.event-meta strong { color: var(--teal); font-size: 14px; }
+.event-meta small { margin-top: 3px; color: var(--muted); font-size: 11px; }
+.brochure-link { display: inline-block; margin-top: 8px; padding-bottom: 3px; color: #087d7d; border-bottom: 1px solid #8ac9bb; font-size: 13px; font-weight: 800; text-decoration: none; }
+.brochure-link:hover { color: #055b60; }
 
-/* Keep required asterisks on the same line as their field labels */
-.form-grid label {
-  display: block;
-}
+form { padding: 42px 0 0; }
+.form-section { margin: 0; padding: 0 0 38px; }
+.form-section + .form-section { padding-top: 34px; border-top: 1px solid var(--line); }
+.section-heading { display: flex; align-items: center; gap: 14px; margin: 0 0 22px; }
+.section-heading > span {
+  flex: 0 0 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 38px;
+  border-radius: 6px;
+  background: #fff0ef;
