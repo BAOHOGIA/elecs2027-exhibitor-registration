@@ -2,7 +2,7 @@
 // Web3Forms sends submissions directly from the browser to the verified recipient.
 // Replace the placeholder below with the Access Key generated at https://web3forms.com/.
 
-const WEB3FORMS_ACCESS_KEY = 'PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE';
+const WEB3FORMS_ACCESS_KEY = cce5ba13-7250-4c4c-9310-393527d1b763;
 
 window.dataLayer = window.dataLayer || [];
 
