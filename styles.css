@@ -173,3 +173,122 @@ select:focus {
   .intro p { font-size: 14px; }
   .event-meta span { min-width: 145px; }
 }
+
+
+/* Booth Details: comparison table */
+.booth-spec-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 22px;
+  border: 1px solid #d5e3e1;
+  border-radius: 8px;
+  background: #fff;
+}
+.booth-spec-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  color: #26343b;
+}
+.booth-spec-table thead th {
+  background: #075f69;
+  color: #fff;
+  padding: 14px 12px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+  border-right: 1px solid rgba(255,255,255,.35);
+}
+.booth-spec-table thead th:first-child,
+.booth-spec-table tbody th {
+  width: 18%;
+}
+.booth-spec-table thead th:last-child,
+.booth-spec-table td:last-child {
+  border-right: 0;
+}
+.booth-spec-table tbody th,
+.booth-spec-table tbody td {
+  border-right: 1px solid #d5e3e1;
+  border-bottom: 1px solid #d5e3e1;
+  padding: 16px 18px;
+  vertical-align: middle;
+}
+.booth-spec-table tbody th {
+  text-align: left;
+  font-size: 15px;
+  font-weight: 700;
+  color: #075f69;
+  background: #f7fbfa;
+}
+.booth-spec-table tbody tr:last-child th,
+.booth-spec-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.booth-type-row td {
+  height: 76px;
+  padding: 12px 14px;
+}
+.booth-option {
+  min-height: 48px;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  text-align: center;
+  color: #078b88;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 10px;
+  border-radius: 5px;
+}
+.booth-option input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #078b88;
+  margin: 0;
+  flex: 0 0 auto;
+}
+.booth-option span {
+  color: #075f69;
+}
+.booth-option:has(input:checked) {
+  background: #eff9f6;
+  outline: 2px solid #078b88;
+  outline-offset: -2px;
+}
+.booth-spec-row td {
+  vertical-align: top;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.booth-spec-row ul {
+  margin: 0;
+  padding-left: 17px;
+}
+.booth-spec-row li {
+  margin: 3px 0;
+}
+@media (max-width: 700px) {
+  .booth-spec-table-wrap {
+    margin-left: -2px;
+    margin-right: -2px;
+  }
+  .booth-spec-table {
+    min-width: 720px;
+  }
+  .booth-spec-table thead th {
+    padding: 12px 8px;
+    font-size: 11px;
+  }
+  .booth-spec-table tbody th,
+  .booth-spec-table tbody td {
+    padding: 12px;
+  }
+}

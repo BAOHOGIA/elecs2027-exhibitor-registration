@@ -40,9 +40,7 @@
         <span><strong>17–19 August 2027</strong><small>Exhibition dates</small></span>
         <span><strong>Hall 2, VEC</strong><small>Hanoi, Vietnam</small></span>
       </div>
-      <a class="brochure-link" href="/public/ELECS-Vietnam-2027-Brochure.pdf" target="_blank" rel="noopener">
-  Download ELECS 2027 Brochure ↗
-</a>
+      <a class="brochure-link" href="/public/ELECS-Vietnam-2027-Brochure.pdf" target="_blank" rel="noopener">Download ELECS 2027 Brochure ↗</a>
     </section>
 
     <form id="registrationForm" novalidate>
@@ -75,34 +73,77 @@
         </div>
       </section>
 
-      <section class="form-section">
+      <section class="form-section booth-details-section">
         <div class="section-heading"><span>03</span><h2>Booth Details</h2></div>
-        <p class="helper">Please select your preferred booth type. <b>*</b></p>
-        <p class="booth-note">Standard unit: 3m × 3m / booth. Select your preferred booth category; the applicable rate depends on the application period.</p>
-        <div class="booth-cards">
-          <label class="booth-card"><input type="radio" name="boothType" value="Space Only (minimum 2 booths)" required><span class="booth-name">SPACE ONLY</span><strong>USD 3,000</strong><small>Early-bird rate · USD 3,200 General</small><small>Raw space without additional facilities. Minimum 2 booths.</small></label>
-          <label class="booth-card"><input type="radio" name="boothType" value="Standard"><span class="booth-name">STANDARD</span><strong>USD 3,300</strong><small>Early-bird rate · USD 3,500 General</small><small>Company signboard, carpet, information desk, chair, lights and 5A/220V power outlet.</small></label>
-          <label class="booth-card"><input type="radio" name="boothType" value="Premium"><span class="booth-name">PREMIUM</span><strong>USD 4,400</strong><small>Early-bird rate · USD 4,700 General</small><small>Standard booth facilities with specialized premium booth design and materials.</small></label>
-        </div>
-        <p class="booth-deadline">Early-bird application deadline: March 31, 2027 · General application deadline: June 30, 2027.</p>
-      </section>
-
-      <section class="form-section">
-        <div class="section-heading"><span>04</span><h2>Exhibition Expectations</h2></div>
-        <p class="helper">What are your expectations when joining ELECS Vietnam 2027?</p>
-        <div class="choice-grid">
-          <label class="choice"><input type="checkbox" name="expectations" value="Launch new products"><span>Launch new products</span></label>
-          <label class="choice"><input type="checkbox" name="expectations" value="Networking with industry professionals"><span>Networking with industry professionals</span></label>
-          <label class="choice"><input type="checkbox" name="expectations" value="Explore investment opportunities"><span>Explore investment opportunities</span></label>
-          <label class="choice"><input type="checkbox" name="expectations" value="Increase sales leads"><span>Increase sales leads</span></label>
-          <label class="choice"><input type="checkbox" name="expectations" value="Strengthen company image"><span>Strengthen company image</span></label>
-          <label class="choice"><input type="checkbox" name="expectations" value="Recruit agents or representatives"><span>Recruit agents or representatives</span></label>
+        <div class="booth-spec-table-wrap">
+          <table class="booth-spec-table">
+            <thead>
+              <tr>
+                <th scope="col">CATEGORY</th>
+                <th scope="col">SPACE ONLY</th>
+                <th scope="col">STANDARD</th>
+                <th scope="col">PREMIUM</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="booth-type-row">
+                <th scope="row">Booth type</th>
+                <td>
+                  <label class="booth-option">
+                    <input type="radio" name="boothType" value="Space Only (minimum 2 booths)" required>
+                    <span>SPACE ONLY</span>
+                  </label>
+                </td>
+                <td>
+                  <label class="booth-option">
+                    <input type="radio" name="boothType" value="Standard">
+                    <span>STANDARD</span>
+                  </label>
+                </td>
+                <td>
+                  <label class="booth-option">
+                    <input type="radio" name="boothType" value="Premium">
+                    <span>PREMIUM</span>
+                  </label>
+                </td>
+              </tr>
+              <tr class="booth-spec-row">
+                <th scope="row">Specification</th>
+                <td>
+                  <ul>
+                    <li>Unit: 3m × 3m / booth</li>
+                    <li>Without additional facilities</li>
+                    <li>Additional facilities should be applied separately if necessary</li>
+                    <li>Minimum 2 booths</li>
+                  </ul>
+                </td>
+                <td>
+                  <ul>
+                    <li>Unit: 3m × 3m / booth</li>
+                    <li>Company signboard</li>
+                    <li>Carpet flooring and trash bin</li>
+                    <li>1 information desk with 1 chair</li>
+                    <li>2 fluorescent lights</li>
+                    <li>1 power outlet 5A/220V</li>
+                  </ul>
+                </td>
+                <td>
+                  <ul>
+                    <li>Unit: 3m × 3m / booth</li>
+                    <li>Same as Standard booth</li>
+                    <li>Specialized Premium Booth Design with Premium Material</li>
+                    <li>Minimum 2 booths</li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <section class="form-section two-col-sections">
         <div>
-          <div class="section-heading"><span>05</span><h2>Contact Preference</h2></div>
+          <div class="section-heading"><span>04</span><h2>Contact Preference</h2></div>
           <p class="helper">I would like to be contacted by:</p>
           <div class="choice-stack compact">
             <label class="choice"><input type="checkbox" name="contactPreference" value="Email"><span>Email</span></label>
@@ -111,7 +152,7 @@
           </div>
         </div>
         <div>
-          <div class="section-heading"><span>06</span><h2>How Did You Hear About Us?</h2></div>
+          <div class="section-heading"><span>05</span><h2>How Did You Hear About Us?</h2></div>
           <div class="choice-grid single-col">
             <label class="choice"><input type="checkbox" name="source" value="Email"><span>Email</span></label>
             <label class="choice"><input type="checkbox" name="source" value="Facebook"><span>Facebook</span></label>
