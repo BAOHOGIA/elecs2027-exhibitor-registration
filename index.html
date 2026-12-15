@@ -80,33 +80,30 @@
             <thead>
               <tr>
                 <th scope="col">CATEGORY</th>
-                <th scope="col">SPACE ONLY</th>
-                <th scope="col">STANDARD</th>
-                <th scope="col">PREMIUM</th>
+                <th scope="col">
+                  SPACE ONLY
+                  <label class="booth-option booth-option-header">
+                    <input type="radio" name="boothType" value="Space Only (minimum 2 booths)" required>
+                    <span>Select</span>
+                  </label>
+                </th>
+                <th scope="col">
+                  STANDARD
+                  <label class="booth-option booth-option-header">
+                    <input type="radio" name="boothType" value="Standard">
+                    <span>Select</span>
+                  </label>
+                </th>
+                <th scope="col">
+                  PREMIUM
+                  <label class="booth-option booth-option-header">
+                    <input type="radio" name="boothType" value="Premium">
+                    <span>Select</span>
+                  </label>
+                </th>
               </tr>
             </thead>
             <tbody>
-              <tr class="booth-type-row">
-                <th scope="row">Booth type</th>
-                <td>
-                  <label class="booth-option">
-                    <input type="radio" name="boothType" value="Space Only (minimum 2 booths)" required>
-                    <span>SPACE ONLY</span>
-                  </label>
-                </td>
-                <td>
-                  <label class="booth-option">
-                    <input type="radio" name="boothType" value="Standard">
-                    <span>STANDARD</span>
-                  </label>
-                </td>
-                <td>
-                  <label class="booth-option">
-                    <input type="radio" name="boothType" value="Premium">
-                    <span>PREMIUM</span>
-                  </label>
-                </td>
-              </tr>
               <tr class="booth-spec-row">
                 <th scope="row">Specification</th>
                 <td>
