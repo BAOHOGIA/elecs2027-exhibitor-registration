@@ -20,275 +20,94 @@ body{background:#f3f8f7}.topbar,footer{background:#075f69}
 .submit-wrap button:hover{background:#066d70}
 @media(max-width:700px){.brand img{width:112px;height:48px}.booth-cards{grid-template-columns:1fr}.event-meta{gap:8px}.event-meta span{min-width:145px;flex:1}}
 
-/* ELECS Vietnam 2027 visual refresh — inspired by the supplied teal wave KV */
-:root {
-  --ink: #142b32;
-  --muted: #60747a;
-  --line: #dce9e7;
-  --accent: #078b88;
-  --accent-dark: #056b70;
-  --soft: #eff9f7;
-}
 
+/* ===== ELECS Vietnam 2027: KV-inspired visual refinement ===== */
+
+/* Turquoise-to-teal page background with subtle contour-line texture */
 body {
-  background: #eaf6f4 url('/public/elecs-2027-wave-bg.webp') center top / 100% auto no-repeat;
-  background-attachment: scroll;
+  position: relative;
+  isolation: isolate;
+  background:
+    linear-gradient(135deg, #f7fcfb 0%, #e2f5f2 38%, #b9e8e2 72%, #dff5f1 100%);
 }
 
-.topbar,
-footer {
-  background: #075f69;
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .48;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' fill='none'%3E%3Cg stroke='%23078b88' stroke-width='1.1' opacity='.34'%3E%3Cpath d='M-80 720 C180 520 330 880 590 690 S970 390 1190 590 S1450 850 1690 610'/%3E%3Cpath d='M-80 740 C180 540 330 900 590 710 S970 410 1190 610 S1450 870 1690 630'/%3E%3Cpath d='M-80 760 C180 560 330 920 590 730 S970 430 1190 630 S1450 890 1690 650'/%3E%3Cpath d='M-80 780 C180 580 330 940 590 750 S970 450 1190 650 S1450 910 1690 670'/%3E%3Cpath d='M-80 800 C180 600 330 960 590 770 S970 470 1190 670 S1450 930 1690 690'/%3E%3Cpath d='M-80 820 C180 620 330 980 590 790 S970 490 1190 690 S1450 950 1690 710'/%3E%3Cpath d='M-80 840 C180 640 330 1000 590 810 S970 510 1190 710 S1450 970 1690 730'/%3E%3Cpath d='M-80 860 C180 660 330 1020 590 830 S970 530 1190 730 S1450 990 1690 750'/%3E%3Cpath d='M-80 880 C180 680 330 1040 590 850 S970 550 1190 750 S1450 1010 1690 770'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: cover;
+  background-position: center bottom;
 }
 
+/* White header and larger, clearer event logo */
 .topbar {
-  min-height: 82px;
-  box-shadow: 0 4px 18px rgba(4, 64, 69, .12);
+  height: 104px;
+  background: #ffffff;
+  color: #075f69;
+  padding: 0 max(5vw, 24px);
+  box-shadow: 0 3px 18px rgba(7, 95, 105, .09);
+}
+
+.brand {
+  align-items: center;
+  justify-content: center;
 }
 
 .brand img {
-  width: 154px;
-  height: 62px;
-  object-fit: contain;
   display: block;
-  background: #fff;
-  border-radius: 6px;
-  padding: 4px;
+  width: 210px;
+  height: 88px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 0;
+  padding: 0;
 }
 
-.page-wrap {
-  overflow: hidden;
-  margin-top: 34px;
-  padding: 0 68px 58px;
-  border: 1px solid rgba(205, 229, 225, .9);
-  border-radius: 12px;
-  box-shadow: 0 18px 55px rgba(10, 65, 68, .10);
-}
-
-.intro {
-  position: relative;
-  isolation: isolate;
-  max-width: none;
-  margin: 0 -68px 42px;
-  padding: 64px 68px 76px;
-  min-height: 430px;
-  background-image: url('/public/elecs-2027-wave-bg.webp');
-  background-size: cover;
-  background-position: center 57%;
-  background-repeat: no-repeat;
-  text-align: center;
-}
-
-.intro::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(180deg, rgba(255,255,255,.12) 0%, rgba(255,255,255,.03) 48%, rgba(0,111,112,.10) 100%);
-}
-
-.intro h1 {
-  color: #102d33;
-  text-shadow: 0 1px 0 rgba(255,255,255,.45);
-}
-
-.intro p {
-  max-width: 740px;
-  margin: 0 auto;
-  color: #425e63;
-}
-
-.eyebrow {
-  color: #087d7d;
-}
-
-.title-rule {
-  background: linear-gradient(90deg, #087d7d, #69bd49, #f0d51c);
-}
-
-.event-meta {
-  margin-top: 28px;
-}
-
-.event-meta span {
-  min-width: 190px;
-  border: 1px solid rgba(255,255,255,.72);
-  background: rgba(255,255,255,.88);
-  box-shadow: 0 8px 24px rgba(3, 73, 76, .08);
-  backdrop-filter: blur(5px);
-}
-
-.brochure-link {
-  margin-top: 13px;
+.topbar-label {
   color: #075f69;
-  border-bottom-color: rgba(7,125,125,.45);
-}
-
-.form-section {
-  border-top-color: #dce9e7;
-}
-
-.section-heading > span {
-  color: #087d7d;
-  background: #e9f6f3;
-}
-
-input:not([type=checkbox]):not([type=radio]),
-select {
-  border-color: #cbdedb;
-  border-radius: 6px;
-}
-
-input:focus,
-select:focus {
-  border-color: #078b88 !important;
-  box-shadow: 0 0 0 3px rgba(7,139,136,.12);
-}
-
-.submit-wrap button {
-  background: linear-gradient(100deg, #087d7d, #079b91);
-  box-shadow: 0 7px 18px rgba(7,125,125,.20);
-  border-radius: 6px;
-}
-
-.submit-wrap button:hover {
-  background: #056b70;
-}
-
-@media (max-width: 700px) {
-  .topbar { min-height: 68px; }
-  .brand img { width: 118px; height: 48px; }
-  .page-wrap {
-    width: calc(100% - 20px);
-    margin: 14px auto 28px;
-    padding: 0 20px 38px;
-    border-radius: 10px;
-  }
-  .intro {
-    min-height: 390px;
-    margin: 0 -20px 30px;
-    padding: 48px 20px 62px;
-    background-position: center 55%;
-  }
-  .intro h1 { font-size: 29px; }
-  .intro p { font-size: 14px; }
-  .event-meta span { min-width: 145px; }
-}
-
-
-/* Booth Details: comparison table */
-.booth-spec-table-wrap {
-  width: 100%;
-  overflow-x: auto;
-  margin-top: 22px;
-  border: 1px solid #d5e3e1;
-  border-radius: 8px;
-  background: #fff;
-}
-.booth-spec-table {
-  width: 100%;
-  min-width: 760px;
-  border-collapse: collapse;
-  table-layout: fixed;
-  color: #26343b;
-}
-.booth-spec-table thead th {
-  background: #075f69;
-  color: #fff;
-  padding: 14px 12px;
-  text-align: center;
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: 1.1px;
-  border-right: 1px solid rgba(255,255,255,.35);
-}
-.booth-spec-table thead th:first-child,
-.booth-spec-table tbody th {
-  width: 18%;
-}
-.booth-spec-table thead th:last-child,
-.booth-spec-table td:last-child {
-  border-right: 0;
-}
-.booth-spec-table tbody th,
-.booth-spec-table tbody td {
-  border-right: 1px solid #d5e3e1;
-  border-bottom: 1px solid #d5e3e1;
-  padding: 16px 18px;
-  vertical-align: middle;
-}
-.booth-spec-table tbody th {
-  text-align: left;
-  font-size: 15px;
   font-weight: 700;
-  color: #075f69;
-  background: #f7fbfa;
 }
-.booth-spec-table tbody tr:last-child th,
-.booth-spec-table tbody tr:last-child td {
-  border-bottom: 0;
-}
-.booth-type-row td {
-  height: 76px;
-  padding: 12px 14px;
-}
-.booth-option {
-  min-height: 48px;
-  height: 100%;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  cursor: pointer;
-  text-align: center;
-  color: #078b88;
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: 1px;
-  padding: 10px;
-  border-radius: 5px;
-}
-.booth-option input[type="radio"] {
-  width: 18px;
-  height: 18px;
-  accent-color: #078b88;
-  margin: 0;
-  flex: 0 0 auto;
-}
-.booth-option span {
-  color: #075f69;
-}
-.booth-option:has(input:checked) {
-  background: #eff9f6;
-  outline: 2px solid #078b88;
-  outline-offset: -2px;
-}
-.booth-spec-row td {
-  vertical-align: top;
-  font-size: 13px;
-  line-height: 1.55;
-}
-.booth-spec-row ul {
-  margin: 0;
-  padding-left: 17px;
-}
-.booth-spec-row li {
-  margin: 3px 0;
-}
+
 @media (max-width: 700px) {
-  .booth-spec-table-wrap {
-    margin-left: -2px;
-    margin-right: -2px;
+  .topbar {
+    height: 78px;
+    padding: 0 18px;
   }
-  .booth-spec-table {
-    min-width: 720px;
+
+  .brand img {
+    width: 150px;
+    height: 66px;
   }
-  .booth-spec-table thead th {
-    padding: 12px 8px;
-    font-size: 11px;
+
+  .topbar-label {
+    font-size: 9px;
+    letter-spacing: .7px;
   }
-  .booth-spec-table tbody th,
-  .booth-spec-table tbody td {
-    padding: 12px;
+}
+
+/* Keep required asterisks on the same line as their field labels */
+.form-grid label {
+  display: block;
+}
+
+.form-grid label b {
+  display: inline;
+  margin-left: 3px;
+  white-space: nowrap;
+}
+
+.form-grid label input:not([type="checkbox"]):not([type="radio"]),
+.form-grid label select {
+  display: block;
+  margin-top: 8px;
+}
+
+@media (max-width: 700px) {
+  body::before {
+    opacity: .3;
   }
 }
