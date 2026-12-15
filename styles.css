@@ -126,6 +126,8 @@ body::before {
 .booth-spec-table tbody th { color: #263a40; font-size: 13px; font-weight: 800; }
 .booth-type-row th, .booth-type-row td { vertical-align: middle; }
 .booth-option { align-items: center; justify-content: flex-start; gap: 8px; white-space: nowrap; }
+.booth-option-header { display: flex; width: max-content; margin: 9px auto 0; }
+.booth-option-header span { font-size: 11px; font-weight: 600; text-transform: none; }
 .booth-option input { margin: 0; }
 .booth-option span { color: #34484d; font-size: 13px; font-weight: 600; }
 .booth-spec-row td { padding-top: 18px; }
