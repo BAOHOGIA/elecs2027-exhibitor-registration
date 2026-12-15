@@ -20,49 +20,156 @@ body{background:#f3f8f7}.topbar,footer{background:#075f69}
 .submit-wrap button:hover{background:#066d70}
 @media(max-width:700px){.brand img{width:112px;height:48px}.booth-cards{grid-template-columns:1fr}.event-meta{gap:8px}.event-meta span{min-width:145px;flex:1}}
 
-
-/* ELECS 2027 - White Header & Larger Logo */
-
-.topbar {
-  height: 100px;
-  background: #ffffff;
-  color: #075f69;
-  padding: 0 max(5vw, 24px);
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+/* ELECS Vietnam 2027 visual refresh — inspired by the supplied teal wave KV */
+:root {
+  --ink: #142b32;
+  --muted: #60747a;
+  --line: #dce9e7;
+  --accent: #078b88;
+  --accent-dark: #056b70;
+  --soft: #eff9f7;
 }
 
-.brand {
-  display: flex;
-  align-items: center;
+body {
+  background: #eaf6f4 url('/public/elecs-2027-wave-bg.webp') center top / 100% auto no-repeat;
+  background-attachment: scroll;
+}
+
+.topbar,
+footer {
+  background: #075f69;
+}
+
+.topbar {
+  min-height: 82px;
+  box-shadow: 0 4px 18px rgba(4, 64, 69, .12);
 }
 
 .brand img {
-  display: block;
-  width: 210px;
-  height: 86px;
+  width: 154px;
+  height: 62px;
   object-fit: contain;
-  background: transparent;
-  padding: 0;
+  display: block;
+  background: #fff;
+  border-radius: 6px;
+  padding: 4px;
 }
 
-.topbar-label {
+.page-wrap {
+  overflow: hidden;
+  margin-top: 34px;
+  padding: 0 68px 58px;
+  border: 1px solid rgba(205, 229, 225, .9);
+  border-radius: 12px;
+  box-shadow: 0 18px 55px rgba(10, 65, 68, .10);
+}
+
+.intro {
+  position: relative;
+  isolation: isolate;
+  max-width: none;
+  margin: 0 -68px 42px;
+  padding: 64px 68px 76px;
+  min-height: 430px;
+  background-image: url('/public/elecs-2027-wave-bg.webp');
+  background-size: cover;
+  background-position: center 57%;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.intro::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(255,255,255,.12) 0%, rgba(255,255,255,.03) 48%, rgba(0,111,112,.10) 100%);
+}
+
+.intro h1 {
+  color: #102d33;
+  text-shadow: 0 1px 0 rgba(255,255,255,.45);
+}
+
+.intro p {
+  max-width: 740px;
+  margin: 0 auto;
+  color: #425e63;
+}
+
+.eyebrow {
+  color: #087d7d;
+}
+
+.title-rule {
+  background: linear-gradient(90deg, #087d7d, #69bd49, #f0d51c);
+}
+
+.event-meta {
+  margin-top: 28px;
+}
+
+.event-meta span {
+  min-width: 190px;
+  border: 1px solid rgba(255,255,255,.72);
+  background: rgba(255,255,255,.88);
+  box-shadow: 0 8px 24px rgba(3, 73, 76, .08);
+  backdrop-filter: blur(5px);
+}
+
+.brochure-link {
+  margin-top: 13px;
   color: #075f69;
-  font-weight: 700;
+  border-bottom-color: rgba(7,125,125,.45);
 }
 
-/* Keep the header responsive on mobile */
+.form-section {
+  border-top-color: #dce9e7;
+}
+
+.section-heading > span {
+  color: #087d7d;
+  background: #e9f6f3;
+}
+
+input:not([type=checkbox]):not([type=radio]),
+select {
+  border-color: #cbdedb;
+  border-radius: 6px;
+}
+
+input:focus,
+select:focus {
+  border-color: #078b88 !important;
+  box-shadow: 0 0 0 3px rgba(7,139,136,.12);
+}
+
+.submit-wrap button {
+  background: linear-gradient(100deg, #087d7d, #079b91);
+  box-shadow: 0 7px 18px rgba(7,125,125,.20);
+  border-radius: 6px;
+}
+
+.submit-wrap button:hover {
+  background: #056b70;
+}
+
 @media (max-width: 700px) {
-  .topbar {
-    height: 82px;
-    padding: 0 18px;
+  .topbar { min-height: 68px; }
+  .brand img { width: 118px; height: 48px; }
+  .page-wrap {
+    width: calc(100% - 20px);
+    margin: 14px auto 28px;
+    padding: 0 20px 38px;
+    border-radius: 10px;
   }
-
-  .brand img {
-    width: 155px;
-    height: 68px;
+  .intro {
+    min-height: 390px;
+    margin: 0 -20px 30px;
+    padding: 48px 20px 62px;
+    background-position: center 55%;
   }
-
-  .topbar-label {
-    font-size: 9px;
-  }
+  .intro h1 { font-size: 29px; }
+  .intro p { font-size: 14px; }
+  .event-meta span { min-width: 145px; }
 }
