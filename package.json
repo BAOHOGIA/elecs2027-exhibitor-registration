@@ -1,0 +1,7 @@
+{
+  "name": "elecs2027-exhibitor-registration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ELECS Vietnam 2027 exhibitor registration form for Vercel",
+  "scripts": { "dev": "vercel dev" }
+}
